@@ -2,6 +2,8 @@
 
 This project builds an anomaly detection pipeline for industrial machine temperature readings using autoencoders. The goal is to learn the normal behavior of a machine from time-series windows and flag abnormal operating patterns using reconstruction error.
 
+**Main result:** a dense autoencoder with 3,054 parameters caught 94% of anomalous windows (ROC-AUC 0.833) and beat LSTM models up to 35 times its size. Labels are proxies based on a temperature threshold.
+
 The project follows a model-development arc:
 
 1. **Understand the signal** using exploratory analysis of machine temperature readings.
@@ -278,8 +280,8 @@ These plots help explain both the behavior of the data and the reason behind the
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-name>
+git clone https://github.com/chakradhar3724/Autoencoders_for_Anomaly_Detection.git
+cd Autoencoders_for_Anomaly_Detection
 ```
 
 ### 2. Create a virtual environment
